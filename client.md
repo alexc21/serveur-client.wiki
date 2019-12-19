@@ -2,13 +2,15 @@
 
 ### code coté client
 
-hote = "localhost"
-port = 12800
+**hote = "localhost"**
+**port = 12800**
 
 
-connexion= socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-connexion.connect((hote, port))
-print("Connexion établie avec le serveur sur le port {}".format(port))
+**connexion= socket.socket(socket.AF_INET, socket.SOCK_STREAM)**
+
+**connexion.connect((hote, port))**
+
+**print("Connexion établie avec le serveur sur le port {}".format(port))**
 
 on demande a l'utilisateur de rentrer les valeurs et le signe de l'opération a faire
 valeur=input()
